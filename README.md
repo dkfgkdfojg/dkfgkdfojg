@@ -60,6 +60,14 @@ Baseline-объём, change request, оценка часов и цены, сог
 - Демо и описание: https://dkfgkdfojg.github.io/siteaudit/
 - Стек: Node.js 26, без зависимостей.
 
+### SiteBox — сайт за 1 день
+
+Генератор одностраничных сайтов для бизнеса без сайта: 4 разные темы, услуги/цены, фото, кнопки звонка и заявка в Telegram/WhatsApp, SEO-база.
+
+- Репозиторий: https://github.com/dkfgkdfojg/sitebox
+- Демо и описание: https://dkfgkdfojg.github.io/sitebox/
+- Стек: Node.js 26, без зависимостей.
+
 ### Leadbot — приём заявок
 
 Telegram-бот, веб-форма, SQLite, email и GitHub Issues. Для приёма заявок с сайта и Telegram.
