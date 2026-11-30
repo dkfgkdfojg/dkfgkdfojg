@@ -68,6 +68,18 @@ Baseline-объём, change request, оценка часов и цены, сог
 - Демо и описание: https://dkfgkdfojg.github.io/sitebox/
 - Стек: Node.js 26, без зависимостей.
 
+### PricePage — прайс из Excel за 10 минут
+
+CSV/JSON прайса → аккуратная HTML-страница: категории, поиск, цены, печать, schema.org. Для салонов, клиник и сервисов.
+
+- Репозиторий: https://github.com/dkfgkdfojg/pricepage
+- Демо и описание: https://dkfgkdfojg.github.io/pricepage/
+- Стек: Node.js 26, без зависимостей.
+
+## Что выходит дальше
+
+Публикую по одному инструменту, с реальными коммитами и демо: ContactKit (кнопки Telegram/WhatsApp), InvoiceRU (счёт/акт), BookingWidget (запись), LocalSEO (проверка карточки), CsvClean (чистка прайсов), темы SiteBox, страница кейсов.
+
 ### Leadbot — приём заявок
 
 Telegram-бот, веб-форма, SQLite, email и GitHub Issues. Для приёма заявок с сайта и Telegram.
