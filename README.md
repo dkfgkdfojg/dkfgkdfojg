@@ -36,6 +36,22 @@
 - Демо и описание: https://dkfgkdfojg.github.io/smena/
 - Стек: Node.js 26, SQLite, без внешних зависимостей.
 
+### Скоуп — платные изменения объёма
+
+Baseline-объём, change request, оценка часов и цены, согласование клиентом по ссылке, версии и история. Для агентств и студий.
+
+- Репозиторий: https://github.com/dkfgkdfojg/skoup
+- Демо и описание: https://dkfgkdfojg.github.io/skoup/
+- Стек: Node.js 26, SQLite, без внешних зависимостей.
+
+### Согласовано.Ремонт — заказ-наряды для сервисов
+
+Заказ-наряд, устройство, этапы, смета и допработы, согласование, RUB, гарантийный талон. Для ремонта техники, инструмента и сервисных центров.
+
+- Репозиторий: https://github.com/dkfgkdfojg/soglasovano-remont
+- Демо и описание: https://dkfgkdfojg.github.io/soglasovano-remont/
+- Стек: Node.js 26, SQLite, без внешних зависимостей.
+
 ### Leadbot — приём заявок
 
 Telegram-бот, веб-форма, SQLite, email и GitHub Issues. Для приёма заявок с сайта и Telegram.
