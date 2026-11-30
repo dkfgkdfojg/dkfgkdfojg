@@ -52,6 +52,14 @@ Baseline-объём, change request, оценка часов и цены, сог
 - Демо и описание: https://dkfgkdfojg.github.io/soglasovano-remont/
 - Стек: Node.js 26, SQLite, без внешних зависимостей.
 
+### SiteAudit — аудит сайта за 10 минут
+
+Локальный инструмент: один GET, проверка мобильности, скорости, заявок, SEO и доверия. На выходе 3 конкретные правки и готовое письмо. Для холодного, но персонального первого контакта.
+
+- Репозиторий: https://github.com/dkfgkdfojg/siteaudit
+- Демо и описание: https://dkfgkdfojg.github.io/siteaudit/
+- Стек: Node.js 26, без зависимостей.
+
 ### Leadbot — приём заявок
 
 Telegram-бот, веб-форма, SQLite, email и GitHub Issues. Для приёма заявок с сайта и Telegram.
