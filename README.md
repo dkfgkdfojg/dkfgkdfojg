@@ -80,6 +80,14 @@ CSV/JSON прайса → аккуратная HTML-страница: катег
 
 Публикую по одному инструменту, с реальными коммитами и демо: ContactKit (кнопки Telegram/WhatsApp), InvoiceRU (счёт/акт), BookingWidget (запись), LocalSEO (проверка карточки), CsvClean (чистка прайсов), темы SiteBox, страница кейсов.
 
+### ContactKit — контакты и vCard
+
+Контактная страница для малого бизнеса: телефон, WhatsApp, Telegram, VK, карта, vCard. Один config → статический сайт.
+
+- Репозиторий: https://github.com/dkfgkdfojg/contactkit
+- Демо: https://dkfgkdfojg.github.io/contactkit/
+- Стек: Node.js 26, без зависимостей.
+
 ### Leadbot — приём заявок
 
 Telegram-бот, веб-форма, SQLite, email и GitHub Issues. Для приёма заявок с сайта и Telegram.
