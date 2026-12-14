@@ -76,9 +76,14 @@ CSV/JSON прайса → аккуратная HTML-страница: катег
 - Демо и описание: https://dkfgkdfojg.github.io/pricepage/
 - Стек: Node.js 26, без зависимостей.
 
-## Что выходит дальше
+## Инструменты
 
-Публикую по одному инструменту, с реальными коммитами и демо: ContactKit (кнопки Telegram/WhatsApp), InvoiceRU (счёт/акт), BookingWidget (запись), LocalSEO (проверка карточки), CsvClean (чистка прайсов), темы SiteBox, страница кейсов.
+- **InvoiceRU** — счёт/акт из JSON в HTML: https://github.com/dkfgkdfojg/invoiceru
+- **BookingWidget** — заявка на запись: https://github.com/dkfgkdfojg/bookingwidget · https://dkfgkdfojg.github.io/bookingwidget/
+- **LocalSEO** — проверка title/meta/NAP/schema/robots: https://github.com/dkfgkdfojg/localseo
+- **CsvClean** — чистка прайсов и контактов: https://github.com/dkfgkdfojg/csvclean
+- **Cases** — кейсы и before/after: https://github.com/dkfgkdfojg/cases · https://dkfgkdfojg.github.io/cases/
+- **IndexCheck** — sitemap/robots/indexability: https://github.com/dkfgkdfojg/indexcheck
 
 ### ContactKit — контакты и vCard
 
